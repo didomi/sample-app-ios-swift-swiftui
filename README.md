@@ -11,9 +11,9 @@ In particular, it shows how to:
 
 This app is also using the Google Mobile Ads SDK as we are taking Google Advertising Products as an example of a commonly used IAB vendor.
 
-The Didomi SDK is added using Swift Package Manager. For examples using CocoaPods, see our other iOS sample apps:
-* https://github.com/didomi/sample-app-ios-swift-storyboard
-* https://github.com/didomi/sample-app-ios-objective-c
+The Didomi SDK and the Google Mobile Ads SDK are added using Swift Package Manager: open `Sample App SwiftUI.xcodeproj` and Xcode resolves them. For other examples, see our other iOS sample apps:
+* Swift with storyboards: https://github.com/didomi/sample-app-ios-swift-storyboard
+* Objective-C: https://github.com/didomi/sample-app-ios-objective-c
 
 ## Content
 
